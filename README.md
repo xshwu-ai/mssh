@@ -1,3 +1,5 @@
+
+
 # mssh
 基于golang (golang.org/x/crypto/ssh) 的批量远程工具，针对多台服务器远程批量执行相同指令，附带文件上传下载的功能，提升服务部署效率
 
@@ -21,7 +23,7 @@ go install
     比如:
     log test.log
     connect <username1> <passwd1> <host1>
-    conenct <username2> <passwd1> <host2>
+    connect <username2> <passwd1> <host2>
     done
     check
 
@@ -74,7 +76,3 @@ go install
 
     * 退出
     [mssh ~]# exit
-
-
-
-
